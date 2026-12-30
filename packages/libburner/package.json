@@ -61,7 +61,7 @@
     "@solana/web3.js": "^1.98.4",
     "abitype": "^1.0.8",
     "axios": "^1.18.0",
-    "bitcoinjs-lib": "^6.1.7"
+    "bitcoinjs-lib": "^6.1.8"
   },
   "devDependencies": {
     "@types/node": "^22.15.2",
